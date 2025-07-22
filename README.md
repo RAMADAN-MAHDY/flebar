@@ -1,40 +1,34 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+          
+# وصف مشروع flepar
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+مشروع "flepar" هو تطبيق ويب مبني باستخدام إطار العمل Next.js مع استخدام React و Tailwind CSS لتصميم الواجهة. التطبيق موجه باللغة العربية ويستخدم اتجاه النص من اليمين إلى اليسار (RTL).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## الهيكلية الأساسية
+- يحتوي المشروع على مجلد `src/app` الذي يحتوي على المكونات والصفحات الرئيسية.
+- هناك مجلد `compnent` يحتوي على مكونات React مثل:
+  - `taple.jsx`: يعرض جدول بيانات مع إمكانية البحث وتحديث حالة القصص.
+  - `admen/home.js`: يعرض بيانات مع إمكانية البحث ويستخدم التخزين المحلي لتحسين الأداء.
+  - `postdetails.jsx`: نموذج لإضافة تفاصيل حالة معينة.
+  - `login.jsx`: نموذج تسجيل الدخول.
+- مجلد `admin` يحتوي على صفحات الإدارة مثل الصفحة الرئيسية وصفحات التفاصيل.
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## الوظائف الرئيسية
+- جلب البيانات من API خارجي (https://flebarapi.vercel.app) لعرض حالة القصص.
+- إمكانية البحث في البيانات المعروضة حسب عدة معايير.
+- تحديث حالة القصص وإرسال التحديثات إلى الخادم.
+- عرض تفاصيل إضافية لكل قصة مع إمكانية إضافة ملاحظات وعدد الاستلام.
+- نظام تسجيل دخول بسيط يعتمد على تخزين بيانات الجلسة في التخزين المحلي.
 
-## Learn More
+## التقنيات المستخدمة
+- Next.js لإدارة الصفحات والتوجيه.
+- React Hooks لإدارة الحالة والتأثيرات الجانبية.
+- Tailwind CSS لتصميم الواجهة بشكل سريع ومرن.
+- استخدام مكتبة date-fns لتنسيق التواريخ باللغة العربية.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
-"# flebars6" 
-"# flebar" 
-"# flebar" 
-"# flebar" 
+## ملاحظات
+- الخلفية في التطبيق تستخدم صورة ثابتة مع إعدادات لتغطية الشاشة بالكامل.
+- يتم التعامل مع البيانات بشكل متزامن مع API مع معالجة الأخطاء.
+- هناك استخدام للتخزين المحلي لتحسين تجربة المستخدم وتقليل طلبات الشبكة.        
